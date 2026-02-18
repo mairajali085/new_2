@@ -2110,11 +2110,15 @@ function createDayCard(recipe) {
 // Filter Recipes
 function filterRecipes() {
     return iftarRecipes.filter(recipe => {
-        const matchesSearch = searchTerm === '' || 
-            recipe.iftari.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-            recipe.dinner.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-            recipe.iftari.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
-            recipe.dinner.description.toLowerCase().includes(searchTerm.toLowerCase());
+        const searchTermLower = searchTerm.toLowerCase();
+        const dayString = `day ${recipe.day}`;
+        const matchesSearch = searchTerm === '' ||
+            recipe.day.toString().includes(searchTerm) ||
+            dayString.includes(searchTermLower) ||
+            recipe.iftari.title.toLowerCase().includes(searchTermLower) ||
+            recipe.dinner.title.toLowerCase().includes(searchTermLower) ||
+            recipe.iftari.description.toLowerCase().includes(searchTermLower) ||
+            recipe.dinner.description.toLowerCase().includes(searchTermLower);
         return matchesSearch;
     });
 }
