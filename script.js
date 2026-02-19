@@ -6,6 +6,7 @@ const iftarRecipes = [
             title: "Qeema Samosas",
             time: "45 mins",
             servings: "4-6",
+            chef: "Chef Daraksha ",
             description: "Delicious crispy samosas filled with spiced minced meat, perfect for breaking fast during Ramadan.",
             ingredients: [
                 "1-2 tbs oil",
@@ -30,6 +31,7 @@ const iftarRecipes = [
             title: "Mutton Biryani",
             time: "60 mins",
             servings: "4-6",
+            chef: "Chef Maliha",
             description: "Special dinner recipe for Ramadan, perfect for Suhoor or post-Iftar meal.",
             ingredients: [
                 "500 grams mutton",
@@ -64,111 +66,103 @@ const iftarRecipes = [
     {
         day: 2,
         iftari: {
-            title: "Creamy Chicken Samosas",
-            time: "50 mins",
+            title: "Moong Dal baray",
+            time: "45 mins",
             servings: "6-8",
-            description: "Crispy samosas filled with creamy chicken mince and cheese, a perfect Ramadan treat.",
+            chef: "Chef Rubina",
+            description: "Sweet and creamy moong dal dessert, a perfect sweet treat for breaking fast during Ramadan.",
             ingredients: [
-                "2 tbs cooking oil",
-                "500g chicken qeema (mince)",
-                "2 medium onions (chopped)",
-                "½ tbs ginger garlic paste",
-                "1 tbs hot sauce",
-                "1 tbs soy sauce",
-                "1 tsp crushed red chilli",
-                "1 tsp Himalayan pink salt (or to taste)",
-                "½ tsp black pepper powder",
-                "1 tbs green chilli (chopped)",
-                "½ cup Olper's cream (room temperature)",
-                "½ cup capsicum (chopped)",
-                "2-3 tbs grated mozzarella cheese",
-                "Handful fresh coriander (chopped)",
-                "3 cups sifted all-purpose flour (maida)",
-                "1 tsp Himalayan pink salt",
-                "3 tbs cooking oil",
-                "1 cup water (as required)",
-                "Olper's cheddar cheese slices",
-                "Flour slurry (2 tbs flour + 4 tbs water)",
-                "Cooking oil for frying"
+                "1 cup Moong Dal Powder",
+                "1 tsp Baking Soda",
+                "500 gms Curd",
+                "2-3 tbsp Sugar Powder (as per taste)",
+                "½ tsp Salt"
             ],
-            link: "https://youtu.be/NC9lhAPO9Fg?si=Rul8RkJhYTWaAVmS"
+            link: "https://youtu.be/xe_uHRccKXQ?si=Zd_3nevjIuvvxkke"
         },
         dinner: {
-            title: "Beef Biryani",
+            title: "Chicken Biryani",
             time: "75 mins",
             servings: "6-8",
-            description: "Aromatic beef biryani with whole spices and layered rice, perfect for Ramadan dinner.",
+            chef: "Chef Daraksha",
+            description: "Aromatic chicken biryani with whole spices, yogurt, and layered basmati rice, perfect for Ramadan dinner.",
             ingredients: [
-                "¾ cup oil",
-                "2 large onions (sliced)",
-                "½ kg beef mix boti",
-                "2½ tbs ginger garlic paste",
-                "2 large tomatoes",
-                "1½ cups water",
-                "1 tbs red chili powder (or to taste)",
-                "½ tsp turmeric powder",
-                "1 tbs coriander powder",
-                "¼ tsp mace powder",
-                "¼ tsp nutmeg powder",
-                "1 tbs Kashmiri red chili powder",
-                "1½ tbs salt (or to taste)",
-                "½ tsp black pepper corns",
-                "1 star anise",
-                "1 black cardamom",
-                "4-5 green cardamoms",
-                "4-5 cloves",
-                "2 cinnamon sticks",
-                "1 bay leaf",
-                "½ cup sour yogurt",
-                "3 tbs lemon juice",
-                "½ bunch fresh coriander",
-                "½ kg basmati rice (soaked & boiled)",
-                "Sliced lemon",
-                "1 medium tomato (sliced)",
-                "1-2 tbs fresh coriander (chopped)",
-                "2½ tbs kewra water",
-                "¼ tsp yellow food color"
+                "Chicken Preparation:",
+                "• Chicken ½ kg",
+                "• Adrak lehsan paste (Ginger garlic paste) 1 tbsp",
+                "• Namak (Salt) 1 tbsp or to taste",
+                "• Turmeric (Haldi) 1¼ tsp",
+                "• Bay leaf 2-3 sticks",
+                "• Cinnamon (Dar chini) 2 sticks",
+                "• Whole spice powder (Garam masala powder) 1 tsp",
+                "• Green chili (chopped) 6",
+                "• Onion (fried) 1 cup",
+                "• Ghee 3 tbs",
+                "Rice Preparation:",
+                "• Water as required",
+                "• Green chilli 2 whole",
+                "• Black cumin (Cumin) 1 tsp",
+                "• Tez pata (Bay leaf) 2",
+                "• Dar chini (Cinnamon) 2 sticks",
+                "• Namak (Salt) 1 tbs",
+                "• Chawal (Rice) ½ kg (soaked for 2 hours)",
+                "Biryani Layers:",
+                "• Marinated chicken & spices",
+                "• Dahi (Yogurt) 1½ cup",
+                "• Green coriander ½ bunch",
+                "• Podina (Mint leaves) ½ bunch",
+                "• Chili 2",
+                "• Chawal (Rice) boiled",
+                "• Ghee 3 tbs",
+                "• Whole spice powder (Garam masala powder) 1 tsp",
+                "• Choti elaichi (Green cardamom) ground 4-5",
+                "• Jaifil & javitri (Nutmeg & mace) grinded ½ tsp",
+                "• Zarda ka rang (Food colour) ½ tsp",
+                "• Pyaz (Onion) fried"
             ],
-            link: "https://youtu.be/jF_UjqsCOf0?si=q4vuAZ7GEcb7rJBg"
+            link: "https://youtu.be/M37g1RRFTD4?si=sJJJsOzibsT9mj0A"
         }
     },
     {
         day: 3,
         iftari: {
-            title: "Pizza Samosas",
+            title: "Creamy Chicken Samosas",
             time: "50 mins",
             servings: "6-8",
-            description: "Crispy samosas with Italian-inspired pizza filling, chicken mince, cheese and vegetables.",
+            chef: "Chef Maliha",
+            description: "Delicious crispy samosas filled with creamy chicken mince, cheese and vegetables - perfect for Ramadan Iftar.",
             ingredients: [
-                "2.5 cups sifted all-purpose flour (maida)",
-                "½ cup semolina (sooji)",
-                "1.5 tsp dried oregano",
-                "1.5 tsp salt",
-                "2-3 tbsp ghee",
-                "1.5 cups warm water (as required)",
-                "2-3 tbsp cooking oil",
-                "400g chicken mince",
-                "1 tsp ginger garlic paste",
-                "2 tbsp chicken tikka masala",
-                "1.5 tsp dried oregano",
-                "1 tsp crushed red chili",
-                "1.5 tbsp lemon juice",
-                "¼ cup water (as required)",
-                "4 tbsp pizza sauce",
-                "½ cup tomatoes (deseeded & chopped)",
-                "½ cup onions (chopped)",
-                "½ cup capsicum (chopped)",
-                "3 tbsp sliced black olives",
-                "Grated cheddar cheese",
-                "Grated mozzarella cheese",
-                "Cooking oil for frying"
+                "Prepare Creamy Chicken Filling:",
+                "• Cooking oil 2 tbs",
+                "• Chicken qeema (Mince) 500g",
+                "• Pyaz (Onion) chopped 2 medium",
+                "• Adrak lehsan paste (Ginger garlic paste) ½ tbs",
+                "• Hot sauce 1 tbs",
+                "• Soy sauce 1 tbs",
+                "• Lal mirch (Red chilli) crushed 1 tsp",
+                "• Himalayan pink salt 1 tsp or to taste",
+                "• Kali mirch powder (Black pepper powder) ½ tsp",
+                "• Hari mirch (Green chilli) chopped 1 tbs",
+                "• Olper's Cream ½ Cup (room temperature)",
+                "• Shimla mirch (Capsicum) chopped ½ Cup",
+                "• Olper's Mozzarella cheese grated 2-3 tbs",
+                "• Hara dhania (Fresh coriander) chopped handful",
+                "Prepare Samosa Dough:",
+                "• Maida (All-purpose flour) sifted 3 Cups",
+                "• Himalayan pink salt 1 tsp or to taste",
+                "• Cooking oil 3 tbs",
+                "• Water 1 Cup or as required",
+                "• Olper's Cheddar cheese slices as required",
+                "• Flour slurry (2 tbs all-purpose flour + 4 tbs water)",
+                "• Cooking oil for frying"
             ],
-            link: "https://youtu.be/B1zum8cHZ4w?si=YIFPQ2n3NcfJK-AJ"
+            link: "https://youtu.be/NC9lhAPO9Fg?si=bD286i5IqsIlLmnG"
         },
         dinner: {
             title: "Aloo Biryani",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Hina",
             description: "Fragrant potato biryani with spiced potatoes and layered basmati rice, perfect for Ramadan dinner.",
             ingredients: [
                 "½ kg small potatoes (peeled)",
@@ -203,23 +197,44 @@ const iftarRecipes = [
     {
         day: 4,
         iftari: {
-            title: "Moong Dal Halwa",
-            time: "45 mins",
+            title: "Pizza Kachori",
+            time: "50 mins",
             servings: "6-8",
-            description: "Sweet and creamy moong dal dessert, a perfect sweet treat for breaking fast during Ramadan.",
+            chef: "Chef Hina",
+            description: "Crispy samosas with Italian-inspired pizza filling, chicken mince, cheese and vegetables.",
             ingredients: [
-                "1 cup moong dal powder",
-                "1 tsp baking soda",
-                "500 gms dahi (yogurt)",
-                "2-3 tbsp powder sugar (as per taste)",
-                "½ tsp salt"
+                "Prepare Dough:",
+                "• Sifted Maida (All-purpose flour) 2.5 Cups",
+                "• Semolina (Sooji) ½ Cup",
+                "• Dried oregano 1.5 tsp",
+                "• Salt 1.5 tsp",
+                "• Ghee 2-3 tbsp",
+                "• Warm water 1.5 Cup or as required",
+                "Prepare Chicken Filling:",
+                "• Cooking oil 2-3 tbsp",
+                "• Chicken mince 400g",
+                "• Adrak lehsan paste (Ginger garlic paste) 1 tsp",
+                "• Chicken tikka masala 2 tbs",
+                "• Dried oregano 1 & ½ tsp",
+                "• Red chilli crushed 1 tsp",
+                "• Lemon juice 1 & ½ tbs",
+                "• Water ¼ Cup or as required",
+                "• Pizza sauce 4 tbs",
+                "• Tamatar (Tomato) deseeded & chopped ½ Cup",
+                "• Pyaz (Onion) chopped ½ Cup",
+                "• Shimla chilli (Capsicum) chopped ½ Cup",
+                "• Black olives sliced 3 tbs",
+                "• Cheddar cheese grated",
+                "• Mozzarella cheese grated",
+                "• Cooking oil for frying"
             ],
-            link: "https://youtu.be/xe_uHRccKXQ?si=irLve7JXCk7FSZH0"
+            link: "https://youtu.be/B1zum8cHZ4w?si=aOlM4_rH7vO0IsyJ"
         },
         dinner: {
             title: "Mutton Masoor Dal",
             time: "70 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Hearty mutton and lentil curry with aromatic spices, perfect for Ramadan dinner.",
             ingredients: [
                 "Masoor dal (red lentils)",
@@ -249,9 +264,10 @@ const iftarRecipes = [
     {
         day: 5,
         iftari: {
-            title: "Cheese Sticks",
+            title: "Cheese Balls",
             time: "35 mins",
             servings: "4-6",
+            chef: "Chef Daraksha",
             description: "Crispy fried mozzarella cheese sticks with Italian herbs, perfect for Ramadan Iftar.",
             ingredients: [
                 "200g Olper's mozzarella cheese (or as required)",
@@ -270,6 +286,7 @@ const iftarRecipes = [
             title: "Chicken Manchurian",
             time: "50 mins",
             servings: "4-6",
+            chef: "Chef Maliha",
             description: "Indo-Chinese style chicken in spicy Manchurian sauce with vegetables, perfect for Ramadan dinner.",
             ingredients: [
                 "½ kg boneless chicken cubes (1 inch size)",
@@ -311,6 +328,7 @@ const iftarRecipes = [
             title: "Mash Ki Daal Ke Baray",
             time: "40 mins",
             servings: "4-6",
+            chef: "Chef Rubina",
             description: "Crispy lentil fritters made from white urad dal, perfect for breaking fast during Ramadan.",
             ingredients: [
                 "½ kg white urad dal",
@@ -322,60 +340,52 @@ const iftarRecipes = [
             link: "https://youtu.be/oJ1MmQHrLm0?si=pUM0czSf7DTmlQ_-"
         },
         dinner: {
-            title: "Chicken Biryani Special",
-            time: "80 mins",
-            servings: "8-10",
-            description: "Royal chicken biryani with whole spices, saffron, and layered basmati rice for Ramadan dinner.",
+            title: "Beef Biryani",
+            time: "75 mins",
+            servings: "6-8",
+            chef: "Chef Daraksha",
+            description: "Aromatic beef biryani with whole spices and layered rice, perfect for Ramadan dinner.",
             ingredients: [
-                "3 blades mace (javitri)",
-                "½ piece nutmeg (jaifil)",
-                "7-8 green cardamoms",
-                "1 tsp cumin seeds (zeera)",
-                "1 tsp caraway seeds (kala zeera)",
-                "½ tsp black peppercorns",
-                "2 black cardamoms",
-                "1 star anise",
-                "5-6 cloves",
-                "2 cinnamon sticks",
-                "1 tsp coriander seeds",
-                "2 bay leaves",
-                "1 kg chicken mix boti",
-                "2 tbs ginger garlic paste",
-                "½ tbs paprika powder",
-                "½ tsp turmeric powder",
-                "1½ tsp salt (or to taste)",
-                "2 tsp red chili powder (or to taste)",
-                "1 tbs chicken powder",
-                "1 tbs prepared spice mix",
-                "1 cup fried onions",
-                "3-4 tbs lemon juice",
-                "1 tbs crushed green chili",
-                "2-3 tbs fresh coriander",
-                "Boiling water (as required)",
-                "1 tbs salt",
-                "2 tbs vinegar",
-                "3-4 green chilies",
-                "750g sella rice (soaked 30 minutes)",
-                "¼ cup ghee",
-                "½ tsp saffron",
-                "1 tbs kewra essence",
-                "¼ cup khoya",
-                "3-4 tbs chopped mint leaves",
-                "½ cup hot water",
-                "250g whisked yogurt",
-                "1-2 tbs chopped mint leaves",
-                "Fried onions",
-                "¼ cup ghee"
+                "• Oil ¾ Cup",
+                "• Onion (sliced) 2 large",
+                "• Beef mixed boti ½ kg",
+                "• Ginger garlic paste 2½ tbsp",
+                "• Tomatoes 2 large",
+                "• Water 1½ Cups",
+                "• Red chili powder 1 tbsp or to taste",
+                "• Turmeric powder ½ tsp",
+                "• Coriander powder 1 tbs",
+                "• Javitri powder (Mace powder) ¼ tsp",
+                "• Jaifil powder (Nutmeg powder) ¼ tsp",
+                "• Kashmiri lal mirch (Kashmiri red chili) powder 1 tbs",
+                "• Namak (Salt) 1½ tbs or to taste",
+                "• Sabut kali mirch (Black pepper corns) ½ tsp",
+                "• Baadiyan ka phool (Star anise) 1",
+                "• Badi elaichi (Black cardamom) 1",
+                "• Hari elaichi (Green cardamom) 4-5",
+                "• Cloves 4-5",
+                "• Darchini (Cinnamon stick) 2",
+                "• Tez paat (Bay leaf) 1",
+                "• Dahi (Yogurt) sour ½ cup",
+                "• Lemon juice 3 tbs",
+                "• Green coriander (Fresh coriander) ½ bunch",
+                "• Chawal (Rice) Basmati ½ kg (soaked 30 minutes and boiled with salt & whole spices)",
+                "• Lemon sliced",
+                "• Tamatar (Tomato) sliced 1 medium",
+                "• Green coriander (Fresh coriander) chopped 1-2 tbs",
+                "• Kewra water 2½ tbs",
+                "• Zarda ka rang (Yellow food colour) ¼ tsp"
             ],
-            link: "https://youtu.be/D5ym5TKaD5o?si=7Z3JHUQmgvFffE5q"
+            link: "https://youtu.be/jF_UjqsCOf0?si=uQWvqdM_YzZfF5ch"
         }
     },
     {
         day: 7,
         iftari: {
-            title: "Chicken Spring Rolls",
+            title: "Chicken Pain Roll",
             time: "45 mins",
             servings: "4-6",
+            chef: "Chef Maliha",
             description: "Crispy egg-coated spring rolls with chicken and vegetable filling, perfect for Ramadan Iftar.",
             ingredients: [
                 "½ tsp black pepper",
@@ -399,9 +409,10 @@ const iftarRecipes = [
             link: "https://youtu.be/Y0J_hl-ao_Q?si=dK8I-k71YIEpRuyd"
         },
         dinner: {
-            title: "Chicken Meatball Biryani",
+            title: "Chicken Moti Biryani",
             time: "80 mins",
             servings: "8-10",
+            chef: "Chef Hina",
             description: "Aromatic biryani with homemade chicken meatballs, layered with spiced basmati rice and garnished with nuts.",
             ingredients: [
                 "500g Falak Extreme Basmati Rice",
@@ -461,9 +472,10 @@ const iftarRecipes = [
     {
         day: 8,
         iftari: {
-            title: "Beef Qeema Samosas",
+            title: "Beef Qeema Kachori",
             time: "50 mins",
             servings: "6-8",
+            chef: "Chef Hina",
             description: "Crispy samosas filled with spiced beef mince, perfect for Ramadan Iftar.",
             ingredients: [
                 "2-3 tbsp cooking oil",
@@ -491,6 +503,7 @@ const iftarRecipes = [
             title: "Aloo Biryani",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Fragrant potato biryani with spiced potatoes and layered basmati rice for Ramadan dinner.",
             ingredients: [
                 "½ kg small potatoes (peeled)",
@@ -528,6 +541,7 @@ const iftarRecipes = [
             title: "Chicken Spring Rolls",
             time: "45 mins",
             servings: "6-8",
+            chef: "Chef Daraksha",
             description: "Crispy fried spring rolls with shredded chicken and vegetables, perfect for Ramadan Iftar.",
             ingredients: [
                 "3-4 tbsp oil",
@@ -550,6 +564,7 @@ const iftarRecipes = [
             title: "Chicken Fried Rice",
             time: "40 mins",
             servings: "4-6",
+            chef: "Chef Maliha",
             description: "Indo-Chinese style chicken fried rice with vegetables and soy sauce, perfect for Ramadan dinner.",
             ingredients: [
                 "250g chicken fillets",
@@ -577,39 +592,41 @@ const iftarRecipes = [
     {
         day: 10,
         iftari: {
-            title: "Homemade Pizza",
-            time: "60 mins",
-            servings: "4-6",
-            description: "Delicious homemade pizza with secret cheese sauce, mozzarella and your favorite toppings for Ramadan Iftar.",
+            title: "Chicken bread cone",
+            time: "50 mins",
+            servings: "6-8",
+            chef: "Chef Rubina",
+            description: "Crispy bread patties filled with spicy chicken and vegetables, perfect for Ramadan Iftar.",
             ingredients: [
-                "All-purpose flour (maida)",
-                "Yeast",
-                "Sugar",
-                "Salt",
-                "Warm water",
-                "Olive oil / oil",
-                "Mozzarella / cheddar cheese",
-                "Butter",
-                "Milk / cream",
-                "Flour (or corn flour for thickening)",
-                "Salt",
-                "Black pepper",
-                "Garlic powder (optional)",
-                "Tomato sauce / pizza sauce",
-                "Extra mozzarella cheese",
-                "Sliced vegetables (onion, capsicum)",
-                "Chicken / pepperoni (optional)",
-                "Oregano / pizza herbs",
-                "Salt",
-                "Black pepper",
-                "Oregano / Italian herbs"
+                "• Cooking oil 2 tbsp",
+                "• Chicken boneless in small cubes 250g",
+                "• Adrak lehsan paste (Ginger garlic paste) 1 tbsp",
+                "• Dahi (Yogurt) 2-3 tbsp",
+                "• Tandoori masala 1½ tbsp",
+                "• Bund gobhi (Cabbage) 1½ cup",
+                "• Green onion (chopped) ¼ cup",
+                "• Black pepper (crushed) 1 tsp",
+                "• Salt ½ tsp or to taste",
+                "• Mayonnaise 3 tbs",
+                "• Tomato ketchup 2 tbs",
+                "• Maida (All-purpose flour) 3 tbs",
+                "• Water 2 tbs or as required",
+                "• Bread slices fresh 14-15",
+                "• Mozzarella cheese grated (as required)",
+                "• Anday (Eggs) 2",
+                "• Water 2 tbs",
+                "• Namak (Salt) ¼ tsp or to taste",
+                "• Kali mirch powder (Black pepper powder) ½ tsp",
+                "• Breadcrumbs 1 Cup or as required",
+                "• Cooking oil for frying"
             ],
-            link: "https://youtu.be/L_3YXVJDD10?si=b0fjOurFKCR0ovD"
+            link: "https://youtu.be/xCVla7HfmD8?si=JwALOL7J1atP1G9b"
         },
         dinner: {
             title: "Mutton Yakhni Pulao",
             time: "75 mins",
             servings: "6-8",
+            chef: "Chef Daraksha",
             description: "Aromatic mutton pulao cooked in rich meat stock with whole spices, perfect for Ramadan dinner.",
             ingredients: [
                 "Mutton (bone-in) or chicken",
@@ -638,23 +655,28 @@ const iftarRecipes = [
     {
         day: 11,
         iftari: {
-            title: "Moong Dal Halwa",
-            time: "45 mins",
-            servings: "6-8",
-            description: "Sweet and creamy moong dal dessert, a perfect sweet treat for breaking fast during Ramadan.",
+            title: "Long Japeness Fries",
+            time: "30 mins",
+            servings: "4-6",
+            chef: "Chef Maliha",
+            description: "Crispy golden french fries seasoned with spices, perfect for Ramadan Iftar snacking.",
             ingredients: [
-                "1 cup moong dal powder",
-                "1 tsp baking soda",
-                "500 gms dahi (yogurt)",
-                "2-3 tbsp powder sugar (as per taste)",
-                "½ tsp salt"
+                "• Potatoes",
+                "• Salt",
+                "• Black pepper",
+                "• Paprika powder (optional)",
+                "• Garlic powder (optional)",
+                "• Parmesan cheese (optional, for flavor)",
+                "• Parsley (optional, for garnish)",
+                "• Oil (for frying)"
             ],
-            link: "https://youtu.be/xe_uHRccKXQ?si=mFHikcKQmIpbCM1k"
+            link: "https://youtu.be/Ibm8SUZwABs?si=S8lLi8VIeGYMMbM1"
         },
         dinner: {
             title: "Moong Dal Gosht",
             time: "70 mins",
             servings: "6-8",
+            chef: "Chef Hina",
             description: "Hearty mutton and moong dal curry with aromatic spices and creamy texture, perfect for Ramadan dinner.",
             ingredients: [
                 "Moong dal (split green gram)",
@@ -679,39 +701,45 @@ const iftarRecipes = [
     {
         day: 12,
         iftari: {
-            title: "Chicken Roll Patties",
-            time: "50 mins",
-            servings: "6-8",
-            description: "Crispy bread patties filled with spicy chicken and vegetables, perfect for Ramadan Iftar.",
+            title: "Pizza",
+            time: "60 mins",
+            servings: "4-6",
+            chef: "Chef Hina",
+            description: "Delicious homemade pizza with secret cheese sauce, mozzarella and your favorite toppings for Ramadan Iftar.",
             ingredients: [
-                "2 tbsp cooking oil",
-                "250g boneless chicken (small cubes)",
-                "1 tbsp ginger garlic paste",
-                "2-3 tbsp yogurt (dahi)",
-                "1½ tbsp tandoori masala",
-                "1½ cup cabbage",
-                "¼ cup chopped green onion",
-                "1 tsp crushed black pepper",
-                "½ tsp salt (or to taste)",
-                "3 tbs mayonnaise",
-                "2 tbs tomato ketchup",
-                "3 tbs all-purpose flour (maida)",
-                "2 tbs water (as required)",
-                "14-15 fresh bread slices",
-                "Grated mozzarella cheese (as required)",
-                "2 eggs (anday)",
-                "2 tbs water",
-                "¼ tsp salt (or to taste)",
-                "½ tsp black pepper powder",
-                "1 cup breadcrumbs (or as required)",
-                "Cooking oil for frying"
+                "Prepare Pizza Dough:",
+                "• All-purpose flour (maida)",
+                "• Yeast",
+                "• Sugar",
+                "• Salt",
+                "• Warm water",
+                "• Olive oil / oil",
+                "Prepare Cheese Sauce:",
+                "• Mozzarella / cheddar cheese",
+                "• Butter",
+                "• Milk / cream",
+                "• Flour (or corn flour for thickening)",
+                "• Salt",
+                "• Black pepper",
+                "• Garlic powder (optional)",
+                "Pizza Toppings:",
+                "• Tomato sauce / pizza sauce",
+                "• Extra mozzarella cheese",
+                "• Sliced vegetables (onion, capsicum)",
+                "• Chicken / pepperoni (optional)",
+                "Seasoning:",
+                "• Oregano / pizza herbs",
+                "• Salt",
+                "• Black pepper",
+                "• Oregano / Italian herbs"
             ],
-            link: "https://youtu.be/xCVla7HfmD8?si=bVSqKZ3lMSVygP1F"
+            link: "https://youtu.be/L_3YXVJDD10?si=svfyv-_RVjNez5Nr"
         },
         dinner: {
             title: "Chicken Biryani",
             time: "75 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Classic chicken biryani with aromatic spices, layered rice and yogurt, perfect for Ramadan dinner.",
             ingredients: [
                 "½ kg chicken",
@@ -749,35 +777,40 @@ const iftarRecipes = [
     {
         day: 13,
         iftari: {
-            title: "Mathri",
-            time: "45 mins",
+            title: "Chicken Kachori",
+            time: "50 mins",
             servings: "6-8",
-            description: "Crispy savory crackers made with spiced flour and lentils, perfect for Ramadan Iftar snack.",
+            chef: "Chef Daraksha",
+            description: "Crispy kachoris filled with spiced chicken mince, perfect for Ramadan Iftar.",
             ingredients: [
-                "2 cups all-purpose flour (maida)",
-                "½ tsp salt",
-                "4 tbsp desi ghee/clarified butter",
-                "½ cup yellow lentils (split moong dal)",
-                "2 tbsp oil",
-                "1 pinch asafoetida",
-                "1 tsp cumin seeds",
-                "1 tbsp crushed coriander seeds",
-                "1 tsp fennel seeds",
-                "1 tbsp crushed ginger",
-                "3 crushed green chilies",
-                "5 tbsp gram flour",
-                "½ tsp red chili powder",
-                "1 tsp salt (or to taste)",
-                "1 tsp garam masala",
-                "1 tsp amchoor (dry mango powder)",
-                "Oil for deep frying"
+                "Prepare Dough:",
+                "• All-purpose flour (Maida) 2 cups",
+                "• Ghee 3-4 tbsp",
+                "• Namak (Salt) ½ tsp",
+                "• Water (as required)",
+                "Prepare Chicken Filling:",
+                "• Oil 2 tbsp",
+                "• Garlic (Chopped Lehsan) 1 tbsp",
+                "• Chicken mince (Chicken qeema) 350 gms",
+                "• Red chili powder (Lal mirch powder) 1 tsp",
+                "• Coriander (Roasted & crushed) ½ tbsp",
+                "• Zeera (Cumin) Roasted & crushed ½ tbsp",
+                "• Garam masala powder (Whole spice powder) ½ tsp",
+                "• Namak (Salt) 1 tsp or to taste",
+                "• Tamatar (Tomato) 1 small",
+                "• Green chilli Chopped 2-3",
+                "• Onion Chopped 1 medium",
+                "• Hara dhania (Coriander) Chopped 3 tbs",
+                "• Maida (All-purpose flour) 3 tbs",
+                "• Ghee (melted) 3 tbs"
             ],
-            link: "https://youtu.be/ESZ0XvIqQY8?si=bpHCOipVH085N56W"
+            link: "https://youtu.be/4ILOpNHaH1A?si=meMXJ-hYYeTCmykj"
         },
         dinner: {
             title: "Mongolian Chicken with Fried Rice",
             time: "55 mins",
             servings: "4-6",
+            chef: "Chef Maliha",
             description: "Indo-Chinese style Mongolian chicken with vegetable fried rice, perfect for Ramadan dinner.",
             ingredients: [
                 "400g boneless chicken (julienne cut)",
@@ -827,6 +860,7 @@ const iftarRecipes = [
             title: "Aloo Tikki",
             time: "50 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Crispy potato patties with herbs and spices, perfect for Ramadan Iftar.",
             ingredients: [
                 "½ kg potatoes (peeled & boiled)",
@@ -857,6 +891,7 @@ const iftarRecipes = [
             title: "Beef Qeema Biryani",
             time: "75 mins",
             servings: "8-10",
+            chef: "Chef Daraksha",
             description: "Aromatic beef mince biryani with whole spices and layered rice, perfect for Ramadan dinner.",
             ingredients: [
                 "750g hand-chopped beef qeema (mince)",
@@ -896,39 +931,29 @@ const iftarRecipes = [
     {
         day: 15,
         iftari: {
-            title: "Chicken Roll Patties",
-            time: "50 mins",
-            servings: "6-8",
-            description: "Crispy bread patties filled with spicy chicken and vegetables, perfect for Ramadan Iftar.",
+            title: "Cheese Balls",
+            time: "35 mins",
+            servings: "4-6",
+            chef: "Chef Maliha",
+            description: "Crispy fried mozzarella cheese balls with Italian herbs, perfect for Ramadan Iftar.",
             ingredients: [
-                "2 tbsp cooking oil",
-                "250g boneless chicken (small cubes)",
-                "1 tbsp ginger garlic paste",
-                "2-3 tbsp yogurt (dahi)",
-                "1½ tbsp tandoori masala",
-                "1½ cup cabbage (bund gobhi)",
-                "¼ cup chopped green onion",
-                "1 tsp crushed black pepper",
-                "½ tsp salt (or to taste)",
-                "3 tbs mayonnaise",
-                "2 tbs tomato ketchup",
-                "3 tbs all-purpose flour (maida)",
-                "2 tbs water (as required)",
-                "14-15 fresh bread slices",
-                "Grated mozzarella cheese (as required)",
-                "2 eggs (anday)",
-                "2 tbs water",
-                "¼ tsp salt (or to taste)",
-                "½ tsp black pepper powder",
-                "1 cup breadcrumbs (or as required)",
-                "Cooking oil for frying"
+                "• Olper's Mozzarella cheese 200g or as required",
+                "• Paprika powder 1 tsp",
+                "• Lehsan powder (Garlic powder) ½ tsp",
+                "• Dried oregano ½ tsp",
+                "• Pickled jalapenos chopped 2 tbsp",
+                "• Maida (All-purpose flour) 1 cup or as required",
+                "• Anday (Eggs) 2",
+                "• Breadcrumbs 1 cup or as required",
+                "• Cooking oil for frying"
             ],
-            link: "https://youtu.be/xCVla7HfmD8?si=byHnNxbedi0CYnoP"
+            link: "https://youtu.be/zUUTMlNtt8Q?si=7eq1vVjJWKJdSlp3"
         },
         dinner: {
             title: "Chicken Tikka Biryani",
             time: "80 mins",
             servings: "8-10",
+            chef: "Chef Hina",
             description: "Aromatic chicken tikka biryani with whole spices, layered rice and smoky flavor, perfect for Ramadan dinner.",
             ingredients: [
                 "⅓ cup yogurt (dahi)",
@@ -987,36 +1012,39 @@ const iftarRecipes = [
     {
         day: 16,
         iftari: {
-            title: "Chicken Samosas",
+            title: "Moong Dal Kachori",
             time: "50 mins",
             servings: "6-8",
-            description: "Crispy samosas filled with spiced chicken mince, perfect for Ramadan Iftar.",
+            chef: "Chef hina",
+            description: "Crispy and savory kachori made with moong dal and aromatic spices, perfect for Ramadan Iftar snacking.",
             ingredients: [
-                "2 cups all-purpose flour (maida)",
-                "3-4 tbsp ghee",
-                "½ tsp salt (namak)",
-                "Water (as required)",
-                "2 tbsp oil",
-                "1 tbsp chopped garlic (lehsan)",
-                "350g chicken mince (chicken qeema)",
-                "1 tsp red chili powder",
-                "½ tbsp roasted & crushed coriander (dhania)",
-                "½ tbsp roasted & crushed cumin (zeera)",
-                "½ tsp whole spice powder",
-                "1 tsp salt (namak) or to taste",
-                "1 small tomato",
-                "2-3 chopped green chilies",
-                "1 medium chopped onion",
-                "3 tbsp chopped coriander",
-                "3 tbsp all-purpose flour",
-                "3 tbsp melted ghee"
+                "Prepare Dough:",
+                "• All-purpose flour (Maida) - 2 cups",
+                "• Salt - ½ tsp",
+                "• Desi ghee / Clarified butter - 4 tbsp",
+                "Prepare Filling:",
+                "• Yellow lentils (split), Moong dal - ½ cup",
+                "• Oil - 2 tbsp",
+                "• Asafoetida - 1 pinch",
+                "• Cumin seeds - 1 tsp",
+                "• Crushed coriander seeds - 1 tbsp",
+                "• Fennel seeds - 1 tsp",
+                "• Crushed ginger - 1 tbsp",
+                "• Crushed green chili - 3",
+                "• Gram flour - 5 tbsp",
+                "• Red chili powder - ½ tsp",
+                "• Salt to taste or 1 tsp",
+                "• Garam masala - 1 tsp",
+                "• Amchoor or Dry mango powder - 1 tsp",
+                "• Oil for deep frying"
             ],
-            link: "https://youtu.be/4ILOpNHaH1A?si=W5rFWTywOxmUzXy4"
+            link: "https://youtu.be/ESZ0XvIqQY8?si=weE0qrJd8KExCtKd"
         },
         dinner: {
             title: "Beef Mince Stir Fry",
             time: "45 mins",
             servings: "4-6",
+            chef: "Chef Rubina",
             description: "Stir-fried beef mince with bell peppers, onions and garlic, perfect for Ramadan dinner.",
             ingredients: [
                 "1 large onion (cubed)",
@@ -1039,9 +1067,10 @@ const iftarRecipes = [
     {
         day: 17,
         iftari: {
-            title: "Chicken Pizza Rolls",
+            title: "Chicken pies",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Daraksha",
             description: "Crispy fried rolls with spicy chicken pizza filling, cheese and vegetables, perfect for Ramadan Iftar.",
             ingredients: [
                 "2 tbs cooking oil",
@@ -1076,6 +1105,7 @@ const iftarRecipes = [
             title: "Mutton Pulao",
             time: "75 mins",
             servings: "6-8",
+            chef: "Chef Maliha",
             description: "Aromatic mutton pulao with whole spices, yogurt and layered rice, perfect for Ramadan dinner.",
             ingredients: [
                 "1 tbs coriander seeds (sabut dhania)",
@@ -1116,9 +1146,10 @@ const iftarRecipes = [
     {
         day: 18,
         iftari: {
-            title: "Moong Dal Halwa",
+            title: "Moong Dal Baray",
             time: "45 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Sweet and creamy moong dal dessert, a perfect sweet treat for breaking fast during Ramadan.",
             ingredients: [
                 "1 cup moong dal powder",
@@ -1133,6 +1164,7 @@ const iftarRecipes = [
             title: "Aloo Biryani",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Daraksha",
             description: "Fragrant potato biryani with spiced potatoes and layered basmati rice, perfect for Ramadan dinner.",
             ingredients: [
                 "½ kg small potatoes (peeled)",
@@ -1167,27 +1199,38 @@ const iftarRecipes = [
     {
         day: 19,
         iftari: {
-            title: "Cheese Sticks",
-            time: "35 mins",
-            servings: "4-6",
-            description: "Crispy fried mozzarella cheese sticks with Italian herbs, perfect for Ramadan Iftar.",
+            title: "Chicken Vegetable Rolls",
+            time: "50 mins",
+            servings: "6-8",
+            chef: "Chef Maliha",
+            description: "Crispy fried chicken and vegetable rolls with cabbage, carrots and peas - perfect for Ramadan Iftar.",
             ingredients: [
-                "200g Olper's mozzarella cheese (or as required)",
-                "1 tsp paprika powder",
-                "½ tsp garlic powder (lehsan powder)",
-                "½ tsp dried oregano",
-                "2 tbsp chopped pickled jalapenos",
-                "1 cup all-purpose flour (maida)",
-                "2 eggs",
-                "1 cup breadcrumbs",
+                "Water 2 Cups",
+                "Boneless Chicken cubes 500g",
+                "Shredded Bund Gobhi (Cabbage) 400g",
+                "Gajar (Carrots) grated 250g",
+                "Peas 1/2 Cup",
+                "Cooking oil 3-4 tbsp",
+                "Cumin seeds roasted and crushed 1 and a half tbsp",
+                "Green chilies chopped 2 tbsp",
+                "Garlic chopped 1 and ½ tbs",
+                "Adrak (Ginger) chopped 1 tbs",
+                "Curry pata (Curry leaves) 6-8",
+                "Maida (All-purpose flour) ½ Cup",
+                "Namak (Salt) 1 tbs or to taste",
+                "Kali mirch (Black pepper) crushed 1 tbs",
+                "Garam masala powder ½ tbs",
+                "Anday (Eggs) whisked 2",
+                "Breadcrumbs 1 Cup or as required",
                 "Cooking oil for frying"
             ],
-            link: "https://youtu.be/zUUTMlNtt8Q?si=3kPUOfDwLH8G9e0s"
+            link: "https://youtu.be/Hqd4Q48NrgU?si=4s6xW51Lo_F8hIjB"
         },
         dinner: {
             title: "Chicken Korma Pulao",
             time: "70 mins",
             servings: "6-8",
+            chef: "Chef Hina",
             description: "Aromatic chicken pulao with creamy korma gravy, whole spices and cashew paste, perfect for Ramadan dinner.",
             ingredients: [
                 "4-5 green chilies",
@@ -1232,9 +1275,10 @@ const iftarRecipes = [
     {
         day: 20,
         iftari: {
-            title: "Homemade Pizza",
+            title: " Pizza",
             time: "60 mins",
             servings: "4-6",
+            chef: "Chef Hina",
             description: "Delicious homemade pizza with secret cheese sauce, mozzarella and your favorite toppings for Ramadan Iftar.",
             ingredients: [
                 "All-purpose flour (maida)",
@@ -1265,6 +1309,7 @@ const iftarRecipes = [
             title: "Aloo Biryani",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Fragrant potato biryani with spiced potatoes and layered basmati rice, perfect for Ramadan dinner.",
             ingredients: [
                 "½ kg small potatoes (peeled)",
@@ -1299,40 +1344,41 @@ const iftarRecipes = [
     {
         day: 21,
         iftari: {
-            title: "Creamy Chicken Crepes",
+            title: "Chicken Bread Rolls",
             time: "50 mins",
             servings: "6-8",
-            description: "Crispy fried crepes filled with creamy chicken and vegetables, perfect for Ramadan Iftar.",
+            chef: "Chef Darsksha",
+            description: "Crispy fried bread rolls filled with spicy chicken, cabbage and cheese - perfect for Ramadan Iftar.",
             ingredients: [
-                "2-3 tbsp cooking oil",
-                "400g chicken mince",
-                "1 tsp garlic paste (lehsan paste)",
-                "½ tsp black pepper powder",
-                "1 tsp crushed red chili",
-                "1 tsp salt (or to taste)",
-                "1 tsp Italian herbs",
-                "½ cup chopped carrots",
-                "½ cup chopped capsicum (shimla mirch)",
-                "½ cup Olper's dairy cream",
-                "3 tbs mayonnaise",
-                "1-2 tbs chopped fresh parsley",
-                "2 eggs (anday)",
-                "½ cup milk (doodh)",
-                "1¼ cup water",
-                "1¾ cup sifted all-purpose flour (maida)",
-                "½ tsp salt (namak)",
-                "2 tbs cooking oil",
-                "Cheddar cheese slices",
-                "2 whisked eggs (anday)",
-                "1 cup breadcrumbs (or as required)",
+                "Cooking oil 2 tbsp",
+                "Boneless chicken in small cubes 250g",
+                "Ginger garlic paste 1 tbsp",
+                "Yogurt 2-3 tbsp",
+                "Tandoori masala 1 and a half tbsp",
+                "Cabbage 1 and a half cup",
+                "Green onion chopped 1/4 cup",
+                "Black pepper crushed 1 tsp",
+                "Salt ½ tsp or to taste",
+                "Mayonnaise 3 tbs",
+                "Tomato ketchup 2 tbs",
+                "Maida (All-purpose flour) 3 tbs",
+                "Water 2 tbs or as required",
+                "Bread slices fresh 14-15",
+                "Mozzarella cheese grated as required",
+                "Anday (Eggs) 2",
+                "Water 2 tbs",
+                "Namak (Salt) 1/4 tsp or to taste",
+                "Kali mirch powder (Black pepper powder) ½ tsp",
+                "Breadcrumbs 1 Cup or as required",
                 "Cooking oil for frying"
             ],
-            link: "https://youtu.be/hx9DIeZospw?si=atGwjZcgf66L4A7X"
+            link: "https://youtu.be/xCVla7HfmD8?si=HkBtMc76paXv5HyV"
         },
         dinner: {
             title: "Mutton Masoor Dal",
             time: "70 mins",
             servings: "6-8",
+            chef: "Chef Maliha",
             description: "Hearty mutton and lentil curry with aromatic spices, perfect for Ramadan dinner.",
             ingredients: [
                 "Masoor dal (red lentils)",
@@ -1362,40 +1408,50 @@ const iftarRecipes = [
     {
         day: 22,
         iftari: {
-            title: "Pizza Samosas",
-            time: "50 mins",
+            title: "Mash Ki Daal Ke Baray",
+            time: "60 mins",
             servings: "6-8",
-            description: "Crispy samosas with Italian-inspired pizza filling, chicken mince, cheese and vegetables.",
+            chef: "Chef Rubina",
+            description: "Crispy lentil fritters with yogurt, chutneys and spices, perfect for Ramadan Iftar.",
             ingredients: [
-                "2.5 cups sifted all-purpose flour (maida)",
-                "½ cup semolina (sooji)",
-                "1.5 tsp dried oregano",
-                "1.5 tsp salt",
-                "2-3 tbsp ghee",
-                "1.5 cups warm water (as required)",
-                "2-3 tbsp cooking oil",
-                "400g chicken mince",
-                "1 tsp ginger garlic paste",
-                "2 tbsp chicken tikka masala",
-                "1.5 tsp dried oregano",
-                "1 tsp crushed red chili",
-                "1.5 tbsp lemon juice",
-                "¼ cup water (as required)",
-                "4 tbsp pizza sauce",
-                "½ cup tomatoes (deseeded & chopped)",
-                "½ cup onions (chopped)",
-                "½ cup capsicum (chopped)",
-                "3 tbsp sliced black olives",
-                "Grated cheddar cheese",
-                "Grated mozzarella cheese",
-                "Cooking oil for frying"
+                "FOR MASH KI DAAL KY BARAY:",
+                "• White urad daal ½kg",
+                "• Water 200ml-250ml",
+                "• Salt ½tsp",
+                "• Baking soda ¼tsp",
+                "• Oil for deep frying",
+                "FOR DAHI BARRA MASALA:",
+                "• Chilli flakes 1tbsp",
+                "• Coriander powder 1tbsp",
+                "• Cumin powder 1tbsp",
+                "• Chaat masala 1tbsp",
+                "• Himalaya black salt ½tbsp",
+                "FOR IMLI KI CHATNI:",
+                "• Tamarind 125g",
+                "• Water 2-3 cups",
+                "• Sugar 150g",
+                "• Roasted cumin powder ½tsp",
+                "• Chilli flakes ½tsp",
+                "• Red chili powder ½tsp",
+                "• Salt ¼tsp or to taste",
+                "FOR ASSEMBLING:",
+                "• Yogurt ½kg",
+                "• Powdered sugar ½cup or to taste",
+                "• Milk as required",
+                "• Green chutney as required",
+                "• Onion 1 medium",
+                "• Tomato 1 medium",
+                "• Green chillies 4-5",
+                "• Fresh coriander 2-3tbsp",
+                "• Papri for serving (optional)"
             ],
-            link: "https://youtu.be/B1zum8cHZ4w?si=u1wCPkjo8RjNHP5r"
+            link: "https://youtu.be/oJ1MmQHrLm0?si=84DtmYmGzik8IaLu"
         },
         dinner: {
             title: "Chicken Biryani",
             time: "70 mins",
             servings: "6-8",
+            chef: "Chef Daraksha",
             description: "Aromatic chicken biryani with whole spices, yogurt and layered rice, perfect for Ramadan dinner.",
             ingredients: [
                 "½ kg chicken",
@@ -1431,166 +1487,208 @@ const iftarRecipes = [
     {
         day: 23,
         iftari: {
-            title: "Mash Ki Daal Ke Baray",
-            time: "60 mins",
-            servings: "6-8",
-            description: "Crispy lentil fritters with yogurt, chutneys and spices, perfect for Ramadan Iftar.",
-            ingredients: [
-                "½ kg white urad dal",
-                "200-250ml water",
-                "½ tsp salt",
-                "¼ tsp baking soda",
-                "Oil for deep frying",
-                "1 tbsp chili flakes",
-                "1 tbsp coriander powder",
-                "1 tbsp cumin powder",
-                "1 tbsp chaat masala",
-                "½ tbsp Himalayan black salt",
-                "125g tamarind",
-                "2-3 cups water",
-                "150g sugar",
-                "½ tsp roasted cumin powder",
-                "½ tsp chili flakes",
-                "½ tsp red chili powder",
-                "¼ tsp salt",
-                "½ kg yogurt",
-                "½ cup powdered sugar (or to taste)",
-                "Milk (as required)",
-                "Green chutney (as required)",
-                "1 medium onion",
-                "1 medium tomato",
-                "4-5 green chilies",
-                "2-3 tbsp fresh coriander",
-                "Papri (for serving, optional)"
-            ],
-            link: "https://youtu.be/oJ1MmQHrLm0?si=aWoPrLG5JQ_grAAD"
-        },
-        dinner: {
-            title: "Beef Biryani",
-            time: "90 mins",
-            servings: "8-10",
-            description: "Aromatic beef biryani with whole spices, layered rice and kewra flavor, perfect for Ramadan dinner.",
-            ingredients: [
-                "¾ cup oil",
-                "2 large onions (sliced)",
-                "½ kg beef mix boti",
-                "2½ tbs ginger garlic paste",
-                "2 large tomatoes",
-                "1½ cups water",
-                "1 tbs red chili powder (or to taste)",
-                "½ tsp turmeric powder",
-                "1 tbs coriander powder",
-                "¼ tsp mace powder",
-                "¼ tsp nutmeg powder",
-                "1 tbs Kashmiri red chili powder",
-                "1½ tbs salt (or to taste)",
-                "½ tsp black pepper corns",
-                "1 star anise",
-                "1 black cardamom",
-                "4-5 green cardamoms",
-                "4-5 cloves",
-                "2 cinnamon sticks",
-                "1 bay leaf",
-                "½ cup sour yogurt",
-                "3 tbsp lemon juice",
-                "½ bunch fresh coriander",
-                "½ kg basmati rice (soaked 30 minutes & boiled)",
-                "Sliced lemon",
-                "1 medium tomato (sliced)",
-                "1-2 tbs chopped fresh coriander",
-                "2½ tbs kewra water",
-                "¼ tsp yellow food color"
-            ],
-            link: "https://youtu.be/jF_UjqsCOf0?si=PiYiNNGgciZXxxmY"
-        }
-    },
-    {
-        day: 24,
-        iftari: {
-            title: "Chicken Roll Patties",
+            title: "Creamy Chicken Crepes",
             time: "50 mins",
             servings: "6-8",
-            description: "Crispy bread patties filled with spicy chicken and vegetables, perfect for Ramadan Iftar.",
+            chef: "Chef Maliha",
+            description: "Crispy fried crepes filled with creamy chicken and vegetables, perfect for Ramadan Iftar.",
             ingredients: [
-                "2 tbsp cooking oil",
-                "250g boneless chicken (small cubes)",
-                "1 tbsp ginger garlic paste",
-                "2-3 tbsp yogurt (dahi)",
-                "1½ tbsp tandoori masala",
-                "1½ cup cabbage (bund gobhi)",
-                "¼ cup chopped green onion",
-                "1 tsp crushed black pepper",
-                "½ tsp salt (or to taste)",
-                "3 tbs mayonnaise",
-                "2 tbs tomato ketchup",
-                "3 tbs all-purpose flour (maida)",
-                "2 tbs water (as required)",
-                "14-15 fresh bread slices",
-                "Grated mozzarella cheese (as required)",
-                "2 eggs (anday)",
-                "2 tbs water",
-                "¼ tsp salt (or to taste)",
-                "½ tsp black pepper powder",
-                "1 cup breadcrumbs (or as required)",
-                "Cooking oil for frying"
+                "PREPARE CREAMY CHICKEN FILLING:",
+                "• Cooking oil 2-3 tbs",
+                "• Chicken qeema (Mince) 400g",
+                "• Lehsan paste (Garlic paste) 1 tsp",
+                "• Kali mirch powder (Black pepper powder) ½ tsp",
+                "• Lal mirch (Red chilli) crushed 1 tsp",
+                "• Namak (Salt) 1 tsp or to taste",
+                "• Italian herbs 1 tsp",
+                "• Gajar (Carrots) chopped ½ Cup",
+                "• Shimla mirch (Capsicum) chopped ½ Cup",
+                "• Olper's Dairy Cream ½ Cup",
+                "• Mayonnaise 3 tbs",
+                "• Fresh parsley chopped 1-2 tbs",
+                "PREPARE CREPES:",
+                "• Anday (Eggs) 2",
+                "• Doodh (Milk) ½ Cup",
+                "• Water 1 & ¼ Cup",
+                "• Maida (All-purpose flour) sifted 1 & ¾ Cup",
+                "• Namak (Salt) ½ tsp",
+                "• Cooking oil 2 tbs",
+                "FOR ASSEMBLING:",
+                "• Cheddar cheese slices",
+                "• Anday (Eggs) whisked 2",
+                "• Breadcrumbs 1 Cup or as required",
+                "• Cooking oil for frying"
             ],
-            link: "https://youtu.be/xCVla7HfmD8?si=0p4aELhtAf55eoNe"
+            link: "https://youtu.be/hx9DIeZospw?si=eSHwNkR_XkGVh3w1"
         },
         dinner: {
             title: "Aloo Biryani",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Fragrant potato biryani with spiced potatoes and layered basmati rice, perfect for Ramadan dinner.",
             ingredients: [
-                "½ kg small potatoes (peeled)",
-                "¼ tsp yellow food colour",
-                "2-3 tbs cooking oil",
-                "1 pinch salt",
-                "1 cup whisked yogurt",
-                "½ tbs red chili powder (or to taste)",
-                "1 sachet (10gms) Knorr chicken powder",
-                "1 tsp garam masala powder",
-                "½ tsp turmeric powder",
-                "1 tbs coriander powder",
-                "1 tsp salt (or to taste)",
-                "¼ tsp nutmeg & mace powder",
-                "2 tbs lemon juice",
-                "½ tbs ginger garlic paste",
-                "2 tbs crushed green chilies",
-                "½ cup fried onions",
-                "¼ cup cooking oil",
-                "½ cup chopped mint leaves",
-                "½ cup chopped fresh coriander",
-                "½ kg basmati rice (boiled 3/4th done)",
-                "1 sachet (10gms) Knorr chicken powder",
-                "1½ tbs ghee",
-                "1-2 tbs water",
-                "½ tsp yellow food colour (as required)",
-                "Fried onions for garnish"
+                "Potatoes (peeled) 1/2 kg small",
+                "Yellow food coloring 1/4 tsp",
+                "Cooking oil 2-3 tbsp",
+                "Salt 1 pinch",
+                "Yogurt (whisked) 1 cup",
+                "Red chili powder 1/2 tbsp or to taste",
+                "Knorr chicken powder 1 sachet (10 gms)",
+                "Garam masala powder 1 tsp",
+                "Haldee powder (Turmeric powder) ½ tsp",
+                "Dhania powder (Coriander powder) 1 tbs",
+                "Namak (Salt) 1 tsp or to taste",
+                "Jaifil & Javatri powder (Nutmeg & Mace powder) 1/4 tsp",
+                "Lemon juice 2 tbs",
+                "Adrak lehsan paste (Ginger garlic paste) ½ tbs",
+                "Hari mirch (Green chilies) crushed 2 tbs",
+                "Pyaz (Onion) fried ½ Cup",
+                "Cooking oil 1/4 Cup",
+                "Podina (Mint leaves) chopped ½ Cup",
+                "Green coriander (Fresh coriander) chopped ½ Cup",
+                "Pyaz (Onion) fried ½ Cup",
+                "Chawal (Rice) basmati ½ kg (boiled until 3/4th done)",
+                "Knorr chicken powder 1 sachet (10 gms)",
+                "Ghee 1 & ½ tbs",
+                "Pani (Water) 1-2 tbs",
+                "Zarda ka rang (Yellow food colour) ½ tsp or as required",
+                "Pyaz (Onion) fried"
             ],
-            link: "https://youtu.be/E5RfC8vLZtk?si=BmKbz12MyRrKrvxn"
+            link: "https://youtu.be/E5RfC8vLZtk?si=0qPwKodLtzj6OJiE"
+        }
+    },
+    {
+        day: 24,
+        iftari: {
+            title: "Pizza Samosas",
+            time: "50 mins",
+            servings: "6-8",
+            chef: "Chef Hina",
+            description: "Crispy samosas with Italian-inspired pizza filling, chicken mince, cheese and vegetables.",
+            ingredients: [
+                "PREPARE DOUGH:",
+                "• Sifted Maida (All-purpose flour) 2.5 Cups",
+                "• Semolina (Sooji) 1/2 Cup",
+                "• Dried oregano 1.5 tsp",
+                "• Salt 1.5 tsp",
+                "• Ghee 2-3 tbsp",
+                "• Warm water 1.5 Cup or as required",
+                "PREPARE CHICKEN FILLING:",
+                "• Cooking oil 2-3 tbsp",
+                "• Chicken mince 400g",
+                "• Adrak lehsan paste (Ginger garlic paste) 1 tsp",
+                "• Chicken tikka masala 2 tbs",
+                "• Dried oregano 1 & ½ tsp",
+                "• Red chilli crushed 1 tsp",
+                "• Lemon juice 1 & ½ tbs",
+                "• Water ¼ Cup or as required",
+                "• Pizza sauce 4 tbs",
+                "• Tamatar (Tomato) deseeded & chopped ½ Cup",
+                "• Pyaz (Onion) chopped ½ Cup",
+                "• Shimla chilli (Capsicum) chopped ½ Cup",
+                "• Black olives sliced 3 tbs",
+                "• Cheddar cheese grated",
+                "• Mozzarella cheese grated",
+                "• Cooking oil for frying"
+            ],
+            link: "https://youtu.be/B1zum8cHZ4w?si=y0oAS3vSpoD9eOGP"
+        },
+        dinner: {
+            title: "Chicken Moti Biryani",
+            time: "80 mins",
+            servings: "8-10",
+            chef: "Chef Hina",
+            description: "Aromatic biryani with homemade chicken meatballs, layered with spiced basmati rice and garnished with nuts.",
+            ingredients: [
+                "500g Falak Extreme Basmati Rice",
+                "Water (as required)",
+                "Boiling water (as required)",
+                "1½ tsp Falak pink salt",
+                "1 tsp cumin seeds (zeera)",
+                "1 tbsp black cardamom (badi elaichi)",
+                "2 tbsp mint leaves (podina)",
+                "Prepare Meatballs:",
+                "• 500g boneless chicken cubes",
+                "• 2-3 tbs fried onions",
+                "• 3-4 green chillies (hari mirch)",
+                "• ½ tsp Falak pink salt (or to taste)",
+                "• 1 tsp coriander powder (dhania powder)",
+                "• 1 tsp cumin powder (zeera powder)",
+                "• 1 tsp Falak black pepper (finely ground)",
+                "• 1 tsp ginger garlic paste (adrak lehsan paste)",
+                "• A handful fresh coriander (hara dhania)",
+                "• 3-4 tbs cooking oil",
+                "Prepare Biryani Masala:",
+                "• 2 small bay leaves",
+                "• 3-4 green cardamoms (hari elaichi)",
+                "• 1 black cardamom (badi elaichi)",
+                "• 5-6 cloves",
+                "• 2-3 cinnamon sticks (darchini)",
+                "• 2 star anise (badiyan ka phool)",
+                "• 1 tsp caraway seeds (shahi zeera)",
+                "• 1 tsp black peppercorns (sabut kali mirch)",
+                "• 2-3 dried plums (aloo bukhara)",
+                "• 1½ tsp red chili powder (or to taste)",
+                "• 1½ tsp coriander powder (dhania powder)",
+                "• 1½ tsp cumin powder (zeera powder)",
+                "• 1 tsp turmeric powder (haldi powder)",
+                "• ¼ tsp nutmeg powder (jaifil powder)",
+                "• ½ tsp Falak pink salt (or to taste)",
+                "• ¼ tsp mace powder (javitri powder)",
+                "• 1 tbs cooking oil",
+                "• 10-12 cashew nuts",
+                "• 2-3 tbs raisins (kishmish)",
+                "• ½ cup ghee (clarified butter)",
+                "• 2-3 medium onions (sliced)",
+                "• 2 medium tomatoes (sliced)",
+                "• 1½ tbs ginger garlic paste (adrak lehsan paste)",
+                "• 1½ tbs green chili paste",
+                "• 1 cup whisked yogurt (dahi)",
+                "• 2 tbs lemon juice",
+                "• 1-2 tbs chopped fresh coriander (green coriander)",
+                "• 1-2 tbs chopped mint leaves (podina)",
+                "• 2 green chillies",
+                "• ½ tsp orange food colour (zarda ka rang) or as required",
+                "• ½ tsp biryani essence (substitute: kewra essence)",
+                "• 1-2 tbs chopped mint leaves (podina)",
+                "• 1-2 tbs chopped fresh coriander (green coriander)",
+                "• 2-3 green chillies",
+                "• 1-2 tbs ghee (clarified butter)",
+                "• Chopped fresh coriander (green coriander) for garnish"
+            ],
+            link: "https://youtu.be/R_cyW7RnGJU?si=64W9M81agX631BBC"
         }
     },
     {
         day: 25,
         iftari: {
-            title: "Moong Dal Halwa",
+            title: "Chicken Wontons",
             time: "45 mins",
             servings: "6-8",
-            description: "Sweet and creamy moong dal dessert, a perfect sweet treat for breaking fast during Ramadan.",
+            chef: "Chef Daraksha",
+            description: "Crispy fried wontons filled with spicy chicken, green onions and capsicum - perfect for Ramadan Iftar.",
             ingredients: [
-                "1 cup moong dal powder",
-                "1 tsp baking soda",
-                "500 gms dahi (yogurt)",
-                "2-3 tbsp powder sugar (as per taste)",
-                "½ tsp salt"
+                "• Boneless Chicken 250 gms",
+                "• Green onion chopped 2 cups",
+                "• Green chilies 7-8",
+                "• Capsicum 1 medium",
+                "• Soy sauce 1 tbsp",
+                "• Black pepper powder ½ tsp",
+                "• Chicken cube ½",
+                "• Oil 1 tsp",
+                "• Salt ¼ tsp or to taste",
+                "• Egg beaten 1",
+                "• Wonton wraps",
+                "• Oil for frying"
             ],
-            link: "https://youtu.be/xe_uHRccKXQ?si=q0PEnZd-lb1nsE-L"
+            link: "https://youtu.be/p2aNZrynJ8o?si=TECyWHQKT4mCWVe5"
         },
         dinner: {
             title: "Chicken Popcorn Biryani",
             time: "60 mins",
             servings: "6-8",
+            chef: "Chef Maliha",
             description: "Crispy chicken popcorn with spiced basmati rice, perfect for Ramadan dinner.",
             ingredients: [
                 "2-3 tbs oil",
@@ -1632,6 +1730,7 @@ const iftarRecipes = [
             title: "Cheesy Vegetable Spring Rolls",
             time: "50 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Crispy spring rolls filled with stir-fried vegetables and melted cheese, perfect for Ramadan Iftar.",
             ingredients: [
                 "2-3 tbsp cooking oil",
@@ -1662,6 +1761,7 @@ const iftarRecipes = [
             title: "Chicken Korma Pulao",
             time: "75 mins",
             servings: "8-10",
+            chef: "Chef Daraksha",
             description: "Aromatic chicken pulao with creamy korma gravy, whole spices and cashew paste, perfect for Ramadan dinner.",
             ingredients: [
                 "4-5 green chilies (hari mirch)",
@@ -1706,9 +1806,10 @@ const iftarRecipes = [
     {
         day: 27,
         iftari: {
-            title: "Creamy Chicken Wontons",
+            title: "Creamy Chicken Samosa",
             time: "50 mins",
             servings: "6-8",
+            chef: "Chef Maliha",
             description: "Crispy fried wontons filled with creamy chicken and vegetables, perfect for Ramadan Iftar.",
             ingredients: [
                 "3 tbsp cooking oil",
@@ -1736,38 +1837,43 @@ const iftarRecipes = [
             link: "https://youtu.be/Ih6Jm8XmX_w?si=QyNyJ6MdL0aJFS0O"
         },
         dinner: {
-            title: "Aloo Biryani",
-            time: "60 mins",
+            title: "Beef Biryani",
+            time: "75 mins",
             servings: "6-8",
-            description: "Fragrant potato biryani with spiced potatoes and layered basmati rice, perfect for Ramadan dinner.",
+            chef: "Chef Hina",
+            description: "Aromatic beef biryani with whole spices, tender beef and layered basmati rice, perfect for Ramadan dinner.",
             ingredients: [
-                "½ kg small potatoes (peeled)",
-                "¼ tsp yellow food colour",
-                "2-3 tbs cooking oil",
-                "1 pinch salt",
-                "1 cup whisked yogurt",
-                "½ tbs red chili powder (or to taste)",
-                "1 sachet (10gms) Knorr chicken powder",
-                "1 tsp garam masala powder",
-                "½ tsp turmeric powder",
-                "1 tbs coriander powder",
-                "1 tsp salt (or to taste)",
-                "¼ tsp nutmeg & mace powder",
-                "2 tbs lemon juice",
-                "½ tbs ginger garlic paste",
-                "2 tbs crushed green chilies",
-                "½ cup fried onions",
-                "¼ cup cooking oil",
-                "½ cup chopped mint leaves",
-                "½ cup chopped fresh coriander",
-                "½ kg basmati rice (boiled 3/4th done)",
-                "1 sachet (10gms) Knorr chicken powder",
-                "1½ tbs ghee",
-                "1-2 tbs water",
-                "½ tsp yellow food colour (as required)",
-                "Fried onions for garnish"
+                "• Oil ¾ Cup",
+                "• Onion (sliced) 2 large",
+                "• Beef mixed botti ½ kg",
+                "• Ginger garlic paste 2½ tbsp",
+                "• Tomatoes 2 large",
+                "• Water 1½ Cups",
+                "• Red chili powder 1 tbsp or to taste",
+                "• Turmeric powder ½ tsp",
+                "• Coriander powder 1 tbs",
+                "• Javitri powder (Mace powder) ¼ tsp",
+                "• Jaifil powder (Nutmeg powder) ¼ tsp",
+                "• Kashmiri lal mirch (Kashmiri red chili) powder 1 tbs",
+                "• Namak (Salt) 1½ tbs or to taste",
+                "• Sabut kali mirch (Black pepper corns) ½ tsp",
+                "• Baadiyan ka phool (Star anise) 1",
+                "• Badi elaichi (Black cardamom) 1",
+                "• Hari elaichi (Green cardamom) 4-5",
+                "• Cloves 4-5",
+                "• Darchini (Cinnamon stick) 2",
+                "• Tez paat (Bay leaf) 1",
+                "• Dahi (Yogurt) sour ½ cup",
+                "• Lemon juice 3 tbs",
+                "• Green coriander (Fresh coriander) ½ bunch",
+                "• Chawal (Rice) Basmati ½ kg (soaked 30 minutes and boiled with salt & whole spices)",
+                "• Lemon sliced",
+                "• Tamatar (Tomato) sliced 1 medium",
+                "• Green coriander (Fresh coriander) chopped 1-2 tbs",
+                "• Kewra water 2½ tbs",
+                "• Zarda ka rang (Yellow food colour) ¼ tsp"
             ],
-            link: "https://youtu.be/E5RfC8vLZtk?si=X4qPfBXyzhnKjmF3"
+            link: "https://youtu.be/jF_UjqsCOf0?si=h42YnRo2QCdjMqaY"
         }
     },
     {
@@ -1776,6 +1882,7 @@ const iftarRecipes = [
             title: "Chicken Spring Rolls",
             time: "45 mins",
             servings: "6-8",
+            chef: "Chef Hina",
             description: "Crispy egg-coated spring rolls with chicken and vegetable filling, perfect for Ramadan Iftar.",
             ingredients: [
                 "½ tsp black pepper",
@@ -1802,6 +1909,7 @@ const iftarRecipes = [
             title: "Chicken Tikka Biryani",
             time: "80 mins",
             servings: "8-10",
+            chef: "Chef Rubina",
             description: "Aromatic chicken tikka biryani with whole spices, layered rice and smoky flavor, perfect for Ramadan dinner.",
             ingredients: [
                 "⅓ cup yogurt (dahi)",
@@ -1860,9 +1968,10 @@ const iftarRecipes = [
     {
         day: 29,
         iftari: {
-            title: "Chicken Roll Patties",
+            title: "Chicken corn",
             time: "50 mins",
             servings: "6-8",
+            chef: "Chef Daraksha",
             description: "Crispy bread patties filled with spicy chicken and vegetables, perfect for Ramadan Iftar.",
             ingredients: [
                 "2 tbsp cooking oil",
@@ -1893,6 +2002,7 @@ const iftarRecipes = [
             title: "Mutton Yakhni Pulao",
             time: "75 mins",
             servings: "6-8",
+            chef: "Chef Maliha",
             description: "Aromatic mutton pulao cooked in rich meat stock with whole spices, perfect for Ramadan dinner.",
             ingredients: [
                 "Mutton (bone-in) or chicken",
@@ -1924,6 +2034,7 @@ const iftarRecipes = [
             title: "Pizza Samosas",
             time: "50 mins",
             servings: "6-8",
+            chef: "Chef Rubina",
             description: "Crispy samosas with Italian-inspired pizza filling, chicken mince, cheese and vegetables for Eid celebration.",
             ingredients: [
                 "2.5 cups sifted all-purpose flour (maida)",
@@ -1955,6 +2066,7 @@ const iftarRecipes = [
             title: "Chicken Tikka Biryani - Eid Special",
             time: "80 mins",
             servings: "8-10",
+            chef: "Chef Daraksha",
             description: "Special Eid dinner - aromatic chicken tikka biryani with whole spices, layered rice and smoky flavor.",
             ingredients: [
                 "⅓ cup yogurt (dahi)",
@@ -2074,6 +2186,9 @@ function renderRecipes() {
 // Create Day Card HTML
 function createDayCard(recipe) {
     const isCompleted = false;
+    const iftariRating = getRecipeRating(recipe.day, 'iftari');
+    const dinnerRating = getRecipeRating(recipe.day, 'dinner');
+    
     return `
         <div class="day-card ${isCompleted ? 'completed' : ''}" data-day="${recipe.day}">
             <span class="day-number">Day ${recipe.day}</span>
@@ -2087,6 +2202,14 @@ function createDayCard(recipe) {
                         <span class="meta-item">⏱️ ${recipe.iftari.time}</span>
                         <span class="meta-item">👥 ${recipe.iftari.servings}</span>
                     </div>
+                    <button class="chef-badge" onclick="event.stopPropagation(); showChef('${recipe.iftari.chef}', '${recipe.iftari.title.replace(/'/g, "\\'")}')">
+                        <span class="chef-icon">👨‍🍳</span>
+                        <span>${recipe.iftari.chef}</span>
+                    </button>
+                    <div class="card-rating">
+                        <span class="card-rating-stars">${getStarDisplay(iftariRating.avg)}</span>
+                        <span class="card-rating-count">(${iftariRating.count})</span>
+                    </div>
                 </div>
                 <div class="meal-divider">
                     <span>OR</span>
@@ -2099,6 +2222,14 @@ function createDayCard(recipe) {
                     <div class="recipe-meta">
                         <span class="meta-item">⏱️ ${recipe.dinner.time}</span>
                         <span class="meta-item">👥 ${recipe.dinner.servings}</span>
+                    </div>
+                    <button class="chef-badge" onclick="event.stopPropagation(); showChef('${recipe.dinner.chef}', '${recipe.dinner.title.replace(/'/g, "\\'")}')">
+                        <span class="chef-icon">👨‍🍳</span>
+                        <span>${recipe.dinner.chef}</span>
+                    </button>
+                    <div class="card-rating">
+                        <span class="card-rating-stars">${getStarDisplay(dinnerRating.avg)}</span>
+                        <span class="card-rating-count">(${dinnerRating.count})</span>
                     </div>
                 </div>
             </div>
@@ -2127,13 +2258,13 @@ function filterRecipes() {
 function openModal(day) {
     const recipe = iftarRecipes.find(r => r.day === day);
     if (!recipe) return;
-    
+
     modalDay.textContent = `Day ${recipe.day}`;
     modalTitle.textContent = `Iftari & Dinner Menu`;
     modalCategory.textContent = 'Choose Your Meal';
     modalTime.textContent = `${recipe.iftari.time} | ${recipe.dinner.time}`;
     modalServings.textContent = `${recipe.iftari.servings} | ${recipe.dinner.servings}`;
-    
+
     // Iftari
     iftariLink.href = recipe.iftari.link;
     iftariDescription.textContent = recipe.iftari.description;
@@ -2141,6 +2272,16 @@ function openModal(day) {
         .map(ing => `<li>${ing}</li>`)
         .join('');
     
+    // Iftari Chef
+    const iftariChefBtn = document.getElementById('iftariChefBtn');
+    const iftariChefName = document.getElementById('iftariChefName');
+    if (iftariChefName) {
+        iftariChefName.textContent = recipe.iftari.chef;
+    }
+    if (iftariChefBtn) {
+        iftariChefBtn.onclick = () => showChef(recipe.iftari.chef, recipe.iftari.title);
+    }
+
     // Dinner
     dinnerLink.href = recipe.dinner.link;
     dinnerDescription.textContent = recipe.dinner.description;
@@ -2148,6 +2289,23 @@ function openModal(day) {
         .map(ing => `<li>${ing}</li>`)
         .join('');
     
+    // Dinner Chef
+    const dinnerChefBtn = document.getElementById('dinnerChefBtn');
+    const dinnerChefName = document.getElementById('dinnerChefName');
+    if (dinnerChefName) {
+        dinnerChefName.textContent = recipe.dinner.chef;
+    }
+    if (dinnerChefBtn) {
+        dinnerChefBtn.onclick = () => showChef(recipe.dinner.chef, recipe.dinner.title);
+    }
+
+    // Update rating displays
+    updateRatingDisplay(day, 'iftari');
+    updateRatingDisplay(day, 'dinner');
+    
+    // Setup rating listeners
+    setupRatingListeners();
+
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
 }
@@ -2210,4 +2368,160 @@ function setupEventListeners() {
 // Utility Functions
 function capitalizeFirst(str) {
     return str.charAt(0).toUpperCase() + str.slice(1);
+}
+
+// Rating Functions
+function getRecipeRating(day, mealType) {
+    const ratings = JSON.parse(localStorage.getItem('ramadanRatings') || '{}');
+    const key = `day${day}-${mealType}`;
+    const mealRatings = ratings[key] || [];
+    
+    if (mealRatings.length === 0) {
+        return { avg: 0, count: 0 };
+    }
+    
+    const avg = mealRatings.reduce((a, b) => a + b, 0) / mealRatings.length;
+    return { avg: Math.round(avg * 10) / 10, count: mealRatings.length };
+}
+
+function saveRating(day, mealType, rating) {
+    const ratings = JSON.parse(localStorage.getItem('ramadanRatings') || '{}');
+    const key = `day${day}-${mealType}`;
+    
+    if (!ratings[key]) {
+        ratings[key] = [];
+    }
+    
+    ratings[key].push(rating);
+    localStorage.setItem('ramadanRatings', JSON.stringify(ratings));
+}
+
+function getUserRating(day, mealType) {
+    const ratings = JSON.parse(localStorage.getItem('ramadanRatings') || '{}');
+    const key = `day${day}-${mealType}`;
+    const mealRatings = ratings[key] || [];
+    
+    if (mealRatings.length === 0) {
+        return 0;
+    }
+    
+    // Return the last rating given by user (most recent)
+    return mealRatings[mealRatings.length - 1];
+}
+
+function getStarDisplay(rating) {
+    const fullStars = Math.floor(rating);
+    const hasHalfStar = rating % 1 >= 0.5;
+    const emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
+    
+    let stars = '';
+    for (let i = 0; i < fullStars; i++) {
+        stars += '★';
+    }
+    if (hasHalfStar) {
+        stars += '½';
+    }
+    for (let i = 0; i < emptyStars; i++) {
+        stars += '☆';
+    }
+    return stars || '☆☆☆☆☆';
+}
+
+function setupRatingListeners() {
+    // Iftari rating
+    const iftariRatingContainer = document.getElementById('iftariRating');
+    if (iftariRatingContainer) {
+        iftariRatingContainer.querySelectorAll('input[type="radio"]').forEach(input => {
+            input.addEventListener('change', (e) => {
+                const rating = parseInt(e.target.value);
+                const currentDay = parseInt(modalDay.textContent.replace('Day ', ''));
+                saveRating(currentDay, 'iftari', rating);
+                updateRatingDisplay(currentDay, 'iftari');
+                renderRecipes(); // Update card display
+            });
+        });
+    }
+    
+    // Dinner rating
+    const dinnerRatingContainer = document.getElementById('dinnerRating');
+    if (dinnerRatingContainer) {
+        dinnerRatingContainer.querySelectorAll('input[type="radio"]').forEach(input => {
+            input.addEventListener('change', (e) => {
+                const rating = parseInt(e.target.value);
+                const currentDay = parseInt(modalDay.textContent.replace('Day ', ''));
+                saveRating(currentDay, 'dinner', rating);
+                updateRatingDisplay(currentDay, 'dinner');
+                renderRecipes(); // Update card display
+            });
+        });
+    }
+}
+
+function updateRatingDisplay(day, mealType) {
+    const rating = getRecipeRating(day, mealType);
+    const prefix = mealType === 'iftari' ? 'iftari' : 'dinner';
+    
+    const avgStarsEl = document.getElementById(`${prefix}AvgStars`);
+    const ratingCountEl = document.getElementById(`${prefix}RatingCount`);
+    
+    if (avgStarsEl) {
+        avgStarsEl.textContent = rating.count > 0 ? getStarDisplay(rating.avg) : 'No ratings yet';
+    }
+    if (ratingCountEl) {
+        ratingCountEl.textContent = rating.count > 0 ? `(${rating.count} rating${rating.count !== 1 ? 's' : ''})` : '';
+    }
+    
+    // Set the user's previous rating
+    const userRating = getUserRating(day, mealType);
+    if (userRating > 0) {
+        const radio = document.querySelector(`input[name="${mealType}-rate"][value="${userRating}"]`);
+        if (radio) {
+            radio.checked = true;
+        }
+    }
+}
+
+// Chef Display Function
+function showChef(chefName, dishName) {
+    // Create chef modal if it doesn't exist
+    let chefModal = document.getElementById('chefModal');
+    if (!chefModal) {
+        chefModal = document.createElement('div');
+        chefModal.id = 'chefModal';
+        chefModal.className = 'modal';
+        chefModal.innerHTML = `
+            <div class="modal-content" style="max-width: 400px;">
+                <button class="modal-close" id="chefModalClose">&times;</button>
+                <div class="chef-modal-content">
+                    <span style="font-size: 4rem;">👨‍🍳</span>
+                    <h3 style="margin-top: 15px;">Recipe by</h3>
+                    <div class="chef-name-display" id="chefNameDisplay"></div>
+                    <div class="chef-dish-name" id="chefDishName"></div>
+                </div>
+            </div>
+        `;
+        document.body.appendChild(chefModal);
+        
+        // Add close listener
+        document.getElementById('chefModalClose').addEventListener('click', closeChefModal);
+        chefModal.addEventListener('click', (e) => {
+            if (e.target === chefModal) closeChefModal();
+        });
+    }
+    
+    // Update content
+    document.getElementById('chefNameDisplay').textContent = chefName;
+    document.getElementById('chefDishName').textContent = dishName;
+    
+    // Show modal
+    chefModal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeChefModal() {
+    const chefModal = document.getElementById('chefModal');
+    if (chefModal) {
+        chefModal.classList.remove('active');
+        document.body.style.overflow = '';
+    }
 }
